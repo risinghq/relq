@@ -156,6 +156,8 @@ async def test_arbiter_predicate_escaping_matches_the_index_whatever_the_session
     standard_conforming_strings: str,
 ) -> None:
     """Constants are inlined, so quotes, backslashes and newlines must round-trip exactly."""
+    if standard_conforming_strings == "off" and postgres_admin.get_server_version().major >= 19:
+        pytest.skip("PostgreSQL 19 removed standard_conforming_strings = off")
     awkward = "it's a \\ back\\\\slash\nnew line é"
     await postgres_admin.execute(f"set standard_conforming_strings = {standard_conforming_strings}")
     # Dollar quoting states the stored predicate without relq's escaping rules.

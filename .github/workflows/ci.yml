@@ -30,11 +30,17 @@ jobs:
       - run: mise run install
       - run: mise run check
 
+  # PostgreSQL 19 removed standard_conforming_strings = off, so 18 keeps that
+  # path tested.
   integration:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        postgres-version: ["18", "19"]
     services:
       postgres:
-        image: postgres:18
+        image: postgres:${{ matrix.postgres-version }}
         env:
           POSTGRES_DB: relq
           POSTGRES_PASSWORD: relq

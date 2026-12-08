@@ -230,6 +230,8 @@ async def test_history_reference_survives_a_migration_search_path_change(
 async def test_splits_plain_escaped_strings_when_standard_conforming_strings_is_off(
     postgres_admin: asyncpg.Connection, tmp_path: Path
 ) -> None:
+    if postgres_admin.get_server_version().major >= 19:
+        pytest.skip("PostgreSQL 19 removed standard_conforming_strings = off")
     migrations = tmp_path / "migrations"
     migrations.mkdir()
     _write(
