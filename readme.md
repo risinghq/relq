@@ -63,22 +63,22 @@ print(rows)  # [(1, 'ada@example.com')]
 
 Queries are built from typed expressions only. relq has no raw SQL fragments. A
 PostgreSQL-only feature raises an error when compiled for SQLite. The
-[dialects page](https://github.com/totallynotdavid/relq/blob/master/docs/dialects.md)
+[dialects page](https://github.com/risinghq/relq/blob/master/docs/dialects.md)
 lists them.
 
 ## Documentation
 
-The [manual](https://github.com/totallynotdavid/relq/blob/master/docs/readme.md)
+The [manual](https://github.com/risinghq/relq/blob/master/docs/readme.md)
 covers installation, queries, execution, migrations, and code generation. Start
 with
-[Get started](https://github.com/totallynotdavid/relq/blob/master/docs/get-started.md).
+[Get started](https://github.com/risinghq/relq/blob/master/docs/get-started.md).
 The
-[architecture](https://github.com/totallynotdavid/relq/blob/master/docs/architecture.md)
+[architecture](https://github.com/risinghq/relq/blob/master/docs/architecture.md)
 maps the code, and
-[contributing](https://github.com/totallynotdavid/relq/blob/master/.github/contributing.md)
+[contributing](https://github.com/risinghq/relq/blob/master/.github/contributing.md)
 explains how to work on relq.
 
 ## License
 
 relq is licensed under the
-[Apache License 2.0](https://github.com/totallynotdavid/relq/blob/master/LICENSE).
+[Apache License 2.0](https://github.com/risinghq/relq/blob/master/LICENSE).

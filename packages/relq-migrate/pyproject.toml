@@ -16,6 +16,11 @@ relq-migrate = "relq_migrate.__main__:main"
 [tool.uv.sources]
 relq-codegen = { workspace = true }
 
+[project.urls]
+Repository = "https://github.com/risinghq/relq"
+Documentation = "https://github.com/risinghq/relq/blob/master/docs/readme.md"
+Issues = "https://github.com/risinghq/relq/issues"
+
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14"]
 build-backend = "uv_build"

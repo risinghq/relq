@@ -19,7 +19,7 @@ release shows before the tag.
 3. Run `mise run check`, commit the release preparation, and merge it.
 
 Before the first tag for a new distribution, create a pending trusted publisher
-on PyPI for owner `totallynotdavid`, repository `relq`, workflow `release.yml`,
+on PyPI for owner `risinghq`, repository `relq`, workflow `release.yml`,
 and environment `pypi`.
 
 ## Sign and publish the tag
