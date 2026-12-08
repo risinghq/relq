@@ -68,9 +68,8 @@ lists them.
 
 ## Documentation
 
-The [manual](https://github.com/risinghq/relq/blob/master/docs/readme.md)
-covers installation, queries, execution, migrations, and code generation. Start
-with
+The [manual](https://github.com/risinghq/relq/blob/master/docs/readme.md) covers
+installation, queries, execution, migrations, and code generation. Start with
 [Get started](https://github.com/risinghq/relq/blob/master/docs/get-started.md).
 The
 [architecture](https://github.com/risinghq/relq/blob/master/docs/architecture.md)
