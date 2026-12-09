@@ -4,6 +4,10 @@ uv = "0.13.13"
 postgres = "19.0"
 oxfmt = "0.82.0"
 
+[env]
+# uv uses the Python mise pins instead of downloading its own.
+UV_PYTHON = { value = "{{ tools.python.path }}", tools = true }
+
 [tasks.install]
 description = "Install every workspace package and dev dependency from uv.lock"
 run = "uv sync --locked --all-packages --all-groups"
